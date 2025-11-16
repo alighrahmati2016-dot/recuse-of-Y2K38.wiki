@@ -1,4 +1,4 @@
-copy this:
+copy this to escape Y2K38 and delete after junary month(2038 year):
 Windows Registry Editor Version 5.00
 
 [HKEY_CURRENT_USER\Software\YearControl]
